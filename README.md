@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Please use the [native SHA-256 continuation](https://github.com/nikiminchev/precision-ceramic-mixer-taps-sha256) for future work. This original SHA-1 repository remains available with its original history, branches, tags, issues and discussions.
+
 # Precision ceramic mixer taps
 
 [English](README.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Italiano](README.it.md)
